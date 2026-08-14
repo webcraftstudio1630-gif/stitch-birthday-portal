@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Message For You</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700&family=Epilogue:wght@700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#b60058",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#e11170",
+                        "on-primary-container": "#fffbff",
+                        "secondary": "#005db8",
+                        "background": "#fcf9f8",
+                        "on-background": "#1c1b1b",
+                        "surface": "#fcf9f8",
+                        "on-surface": "#1c1b1b",
+                        "surface-variant": "#e5e2e1",
+                        "on-surface-variant": "#5b3f46",
+                        "outline-variant": "#e3bdc5"
+                    },
+                    fontFamily: {
+                        "body-md": ["Be Vietnam Pro"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "display-lg": ["Epilogue"],
+                        "headline-sm": ["Epilogue"],
+                        "cursive": ["Great Vibes"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .confetti-piece {
+            position: absolute;
+            width: 10px;
+            height: 20px;
+            background-color: #e11170;
+            opacity: 0;
+            z-index: 50;
+        }
+        @keyframes fall {
+            0% { opacity: 1; top: -10%; transform: translateX(0) rotate(0deg); }
+            100% { opacity: 0; top: 110%; transform: translateX(100px) rotate(360deg); }
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeIn 1s ease forwards;
+        }
+        @keyframes fadeIn {
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden relative">
+
+    <!-- Top Navigation -->
+    <header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm border-b border-outline-variant/50">
+        <div class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+            <div class="flex items-center gap-2 hover:scale-105 active:scale-95 transition-transform cursor-pointer" onclick="window.location.href='../home_the_big_welcome/code.html'">
+                <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">cake</span>
+                <span class="font-headline-sm tracking-tighter text-primary">Madam Jii</span>
+            </div>
+            <nav class="flex gap-4">
+                <a class="text-on-surface-variant font-bold hover:text-primary-container transition-colors" href="../home_the_big_welcome/code.html">Home</a>
+                <a class="text-on-surface-variant font-bold hover:text-primary-container transition-colors" href="../memories/code.html">Memories</a>
+                <a class="text-primary border-b-2 border-primary font-bold hover:text-primary-container transition-colors" href="#">Messages</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-24 pb-20 px-6 md:px-12 max-w-5xl mx-auto">
+        <!-- The Letter -->
+        <article class="bg-white/80 backdrop-blur-sm p-8 md:p-12 rounded-3xl shadow-xl text-lg md:text-xl leading-relaxed text-on-surface-variant space-y-6 fade-in border border-primary/10">
+            <h2 class="font-display-lg text-3xl md:text-5xl text-primary mb-10 text-center">A Special Message For You</h2>
+
+            <p>Today is not just another ordinary day; today is a very special day because it is the day when one of the most precious, beautiful, kind-hearted, and wonderful souls came into this world. On this beautiful occasion, I want to wish you a very, very <strong class="text-primary">Happy Birthday, my dearest Madam Jii!</strong> 🎂🥳💐❤️ I feel truly blessed and lucky to have a person like you in my life. You are not just a special person to me; you are someone who has a very precious place in my heart, and no words will ever be enough to explain how much you mean to me.</p>
+
+            <p>Madam Jii, on your special day, I want to thank you for being such an amazing person. Your kindness, your beautiful smile, your caring nature, your lovely words, and the way you make people feel special are all things that make you truly unforgettable. Whenever I think about the people who have made my life more beautiful, your name will always be among the very first ones that come to my mind. You have a magical way of bringing happiness wherever you go, and your presence itself makes everything feel a little more beautiful.</p>
+
+            <p>I hope this birthday brings you all the happiness that your beautiful heart deserves. May your life always be filled with endless smiles, unforgettable memories, genuine love, peaceful moments, and countless reasons to be happy. May every dream that you have secretly kept in your heart come true, and may every goal you work hard for become a beautiful reality. I pray that God always protects you, guides you, blesses you, and keeps you surrounded by people who truly love, respect, and appreciate you.</p>
+
+            <p>You deserve the very best things in life because you have such a beautiful soul. You deserve happiness that never fades, love that never ends, friendships that remain forever, and success that makes you proud of yourself. Whenever life becomes difficult, I hope you always remember how strong, talented, and wonderful you truly are. Never let difficult days make you forget your worth. You are an incredibly special person, and the world is definitely a better place because you are in it.</p>
+
+            <p>On your birthday, I also want to say something from the deepest corner of my heart. Thank you for all the little things you do, even the things you may not realize are special. Sometimes, a simple conversation with you can make someone's entire day better. Sometimes, your smile can bring happiness without you even trying. Sometimes, your words can give someone the courage to keep going. That is the kind of person you are, Madam Jii—you have a beautiful impact on the lives of people around you simply by being yourself.</p>
+
+            <p>I hope you always keep that beautiful smile on your face. Your smile is one of the most precious things about you, so please never let the worries of life take it away. Whenever you smile, it feels like everything around you becomes brighter. So today, on your birthday, I wish you a lifetime full of genuine smiles and moments that make your heart dance with happiness. May your eyes always shine with dreams, your heart always be filled with hope, and your soul always be surrounded by peace.</p>
+
+            <p>May this new chapter of your life be more beautiful than all the chapters that came before it. May you discover new opportunities, meet wonderful people, experience beautiful adventures, and create memories that you will cherish forever. May every morning bring you new hope and every night give you peaceful sleep. May you have the courage to leave behind everything that hurts you and the strength to hold on to everything that makes you happy.</p>
+
+            <p>Madam Jii, I hope you know how truly valuable you are. Sometimes people forget to tell the special people in their lives how much they mean to them, so today I want to make sure you hear it clearly: <em class="text-primary font-bold">You are precious, you are important, you are loved, and you are deeply appreciated.</em> Your existence matters, your happiness matters, and your dreams matter. Never doubt yourself or your abilities because you are capable of achieving much more than you can imagine.</p>
+
+            <p>As you celebrate another beautiful year of your life, I hope you take a moment to look back at everything you have achieved. Be proud of yourself for every challenge you have overcome, every difficult moment you have survived, and every little victory you have earned. You have come so far, and there is still so much beauty waiting for you in the future. Keep believing in yourself, keep chasing your dreams, and most importantly, keep being the wonderful person you are.</p>
+
+            <p>Today, I wish that your birthday celebration is filled with laughter, love, delicious cake, beautiful surprises, and unforgettable moments. I hope you receive all the love and affection you give to others, multiplied a thousand times. May your phone be filled with beautiful birthday messages, your heart be filled with happiness, and your day be surrounded by the people who make you feel truly special.</p>
+
+            <p>And Madam Jii, if I could give you one gift beyond anything material, I would give you a life where you never have to experience sadness, where your heart is never broken, where your dreams never remain incomplete, and where every day gives you a reason to smile. I would wish that every tear you ever shed is replaced by a thousand happy moments and that every difficulty you face leads you toward something even more beautiful.</p>
+
+            <p>Thank you for being you. Thank you for your kindness. Thank you for your beautiful heart. Thank you for every smile, every word, every moment, and every memory. I hope our bond always remains as beautiful and special as it is today. No matter where life takes us or how much time passes, I will always wish the very best for you and always be grateful that someone as wonderful as you became a part of my life.</p>
+
+            <p>So, once again, with all my heart, I wish you the happiest and most beautiful <strong class="text-primary">Birthday, my dearest Madam Jii!</strong> 🎂💐❤️ May this day mark the beginning of the most amazing year of your life. May you receive unlimited happiness, endless success, true love, good health, and everything your heart desires.</p>
+
+            <p>Keep smiling, keep shining, keep inspiring, and keep being the incredible person you are. Never forget that you are truly one of a kind, and there is no one else in this world quite like you. May your life always be as beautiful as your heart, as bright as your smile, and as wonderful as your presence.</p>
+
+            <p><strong class="text-primary">Happy Birthday once again, my precious Madam Jii!</strong> 🎂🥳💖 May all your wishes come true, may all your dreams take flight, and may every coming year bring you closer to the happiest version of yourself. I hope today reminds you of just how loved and special you truly are.</p>
+
+            <div class="text-center mt-12 pt-8 border-t border-outline-variant/30">
+                <p class="font-display-lg text-2xl text-primary mb-2">Happy Birthday, Madam Jii! 🎂💐❤️✨</p>
+                <p class="font-cursive text-2xl">Stay blessed. Stay happy. Keep smiling forever.</p>
+                <p class="font-bold text-lg mt-4 text-primary">You are truly precious, today, tomorrow, and always. ❤️🥰🌸</p>
+            </div>
+        </article>
+    </main>
+
+    <script>
+        function createConfetti() {
+            const colors = ['#e11170', '#4c96fe', '#ffd9e0', '#ffe173'];
+            const container = document.body;
+            for(let i=0; i<50; i++) {
+                let confetti = document.createElement('div');
+                confetti.classList.add('confetti-piece');
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.animationDelay = Math.random() * 3 + 's';
+                confetti.style.animationDuration = Math.random() * 2 + 3 + 's';
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.animationName = 'fall';
+                confetti.style.animationIterationCount = 'infinite';
+                container.appendChild(confetti);
+            }
+        }
+        createConfetti();
+    </script>
+</body>
+</html>
